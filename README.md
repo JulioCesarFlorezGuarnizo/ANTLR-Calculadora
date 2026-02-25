@@ -334,16 +334,3 @@ Causa:
 
 * Falta implementación de `visitPrintExpr`
 
----
-
-## Conclusión
-
-Este proyecto demuestra la construcción de un intérprete básico utilizando ANTLR4, aplicando conceptos de análisis léxico, sintáctico y evaluación semántica mediante el patrón Visitor.
-
-Permite comprender cómo se procesan lenguajes formales y cómo se puede construir un lenguaje propio de manera estructurada.
-
----
-
-## Autor
-
-Proyecto académico desarrollado como práctica de procesamiento de lenguajes.
